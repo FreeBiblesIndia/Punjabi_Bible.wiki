@@ -1,1 +1,1 @@
-![](http://freebiblesindia.com/images/header.png)
+![Logo](https://avatars3.githubusercontent.com/u/24899340?v=3&amp;s=280)
